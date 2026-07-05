@@ -1,0 +1,913 @@
+Update my portfolio with the following changes carefully. Do NOT miss any requirement.
+
+
+
+==========================
+
+1. CHANGE THE COLOR THEME
+
+==========================
+
+
+
+I no longer want the dark blue cyberpunk theme.
+
+
+
+Replace it with a modern, clean, premium light theme.
+
+
+
+Design inspiration:
+
+
+
+• Apple
+
+• Linear
+
+• Vercel
+
+• Notion
+
+• Stripe
+
+
+
+Primary colors:
+
+
+
+Background:
+
+#F8FAFC
+
+
+
+Cards:
+
+White
+
+
+
+Accent:
+
+#6366F1
+
+
+
+Secondary:
+
+#8B5CF6
+
+
+
+Highlights:
+
+#06B6D4
+
+
+
+Text:
+
+Dark Gray (#111827)
+
+
+
+Use lots of white space.
+
+
+
+Keep glassmorphism very subtle.
+
+
+
+Use soft shadows instead of glowing neon effects.
+
+
+
+The website should feel elegant, premium, modern and professional.
+
+
+
+NOT like a gaming website.
+
+
+
+==========================
+
+2. KEEP ANIMATIONS
+
+==========================
+
+
+
+Keep all animations.
+
+
+
+Smooth scrolling
+
+
+
+Page transitions
+
+
+
+Hover effects
+
+
+
+Floating cards
+
+
+
+Typing animation
+
+
+
+Reveal animations
+
+
+
+Magnetic buttons
+
+
+
+Micro interactions
+
+
+
+Animated counters
+
+
+
+Everything should remain smooth and premium.
+
+
+
+==========================
+
+3. REMOVE FAKE GITHUB CONTRIBUTIONS
+
+==========================
+
+
+
+Remove the entire GitHub contribution graph.
+
+
+
+Remove fake contribution activity.
+
+
+
+Remove fake commit history.
+
+
+
+Remove fake contribution calendar.
+
+
+
+Remove fake repository statistics.
+
+
+
+Instead show:
+
+
+
+Pinned Projects
+
+
+
+GitHub Profile button
+
+
+
+GitHub followers (if available)
+
+
+
+GitHub repositories
+
+
+
+GitHub icon
+
+
+
+GitHub link
+
+
+
+Nothing fake should remain.
+
+
+
+==========================
+
+4. UPDATE MY GITHUB
+
+==========================
+
+
+
+Replace every GitHub link with:
+
+
+
+https://github.com/saikalyan132
+
+
+
+Use this everywhere.
+
+
+
+Hero Section
+
+
+
+Footer
+
+
+
+Contact
+
+
+
+Coding Profiles
+
+
+
+Buttons
+
+
+
+Project Links
+
+
+
+==========================
+
+5. UPDATE MY LINKEDIN
+
+==========================
+
+
+
+Replace every LinkedIn link with
+
+
+
+https://www.linkedin.com/in/madhav-kalyan-730178291/
+
+
+
+Use everywhere.
+
+
+
+Hero
+
+
+
+Footer
+
+
+
+Contact
+
+
+
+Social Buttons
+
+
+
+==========================
+
+6. MAKE SKILL PERCENTAGES HONEST
+
+==========================
+
+
+
+Do NOT exaggerate my skills.
+
+
+
+I prefer realistic percentages.
+
+
+
+Reduce almost every skill by around 15–20%.
+
+
+
+Especially reduce:
+
+
+
+Java
+
+
+
+JavaScript
+
+
+
+TypeScript
+
+
+
+because I only know the basics.
+
+
+
+Suggested percentages:
+
+
+
+Programming
+
+
+
+Java → 58%
+
+
+
+Python → 72%
+
+
+
+C++ → 68%
+
+
+
+JavaScript → 50%
+
+
+
+TypeScript → 45%
+
+
+
+Frontend
+
+
+
+HTML → 78%
+
+
+
+CSS → 75%
+
+
+
+React → 65%
+
+
+
+Tailwind CSS → 70%
+
+
+
+Backend
+
+
+
+Node.js → 58%
+
+
+
+Express.js → 55%
+
+
+
+REST APIs → 60%
+
+
+
+JWT → 50%
+
+
+
+Databases
+
+
+
+MongoDB → 65%
+
+
+
+MySQL → 60%
+
+
+
+AI / ML
+
+
+
+Machine Learning → 72%
+
+
+
+NLP → 70%
+
+
+
+Scikit-learn → 68%
+
+
+
+Pandas → 72%
+
+
+
+NumPy → 70%
+
+
+
+Tools
+
+
+
+Git → 72%
+
+
+
+GitHub → 75%
+
+
+
+VS Code → 90%
+
+
+
+Postman → 68%
+
+
+
+Linux → 55%
+
+
+
+These values should be represented visually.
+
+
+
+Do not make any skill above 90%.
+
+
+
+==========================
+
+7. MAKE PROJECTS MORE IMPORTANT
+
+==========================
+
+
+
+Increase the size of the Projects section.
+
+
+
+Projects should become the highlight of the website.
+
+
+
+Each project should include:
+
+
+
+Hero Image
+
+
+
+Project Overview
+
+
+
+Problem Statement
+
+
+
+Solution
+
+
+
+Architecture
+
+
+
+Features
+
+
+
+Tech Stack
+
+
+
+Challenges
+
+
+
+Screenshots
+
+
+
+REST APIs Used
+
+
+
+Future Improvements
+
+
+
+GitHub Button
+
+
+
+Live Demo Button
+
+
+
+Timeline
+
+
+
+==========================
+
+8. IMPROVE TYPOGRAPHY
+
+==========================
+
+
+
+Use premium fonts.
+
+
+
+Recommended:
+
+
+
+Inter
+
+
+
+Plus Jakarta Sans
+
+
+
+Space Grotesk
+
+
+
+Satoshi
+
+
+
+Use better spacing.
+
+
+
+Increase readability.
+
+
+
+==========================
+
+9. IMPROVE THE HERO SECTION
+
+==========================
+
+
+
+Keep the layout.
+
+
+
+Improve the spacing.
+
+
+
+Reduce excessive glow.
+
+
+
+Make the profile card cleaner.
+
+
+
+Use softer gradients.
+
+
+
+Improve CTA buttons.
+
+
+
+==========================
+
+10. CERTIFICATES
+
+==========================
+
+
+
+Keep the Oracle Java certificate featured.
+
+
+
+Show all certificates inside elegant cards.
+
+
+
+Open inside a modal.
+
+
+
+Allow zoom.
+
+
+
+Add issuer.
+
+
+
+Issue date.
+
+
+
+Credential details.
+
+
+
+==========================
+
+11. ACHIEVEMENTS
+
+==========================
+
+
+
+Use achievement cards.
+
+
+
+Include:
+
+
+
+Oracle Certified Professional Java SE 17
+
+
+
+Best PPT & Presentation Award
+
+
+
+Adobe India Hackathon
+
+
+
+CODE4HER
+
+
+
+Internship
+
+
+
+Keep them minimal.
+
+
+
+==========================
+
+12. ABOUT SECTION
+
+==========================
+
+
+
+Improve the wording.
+
+
+
+Make it sound natural.
+
+
+
+Do not use AI-generated clichés.
+
+
+
+Write like a real software engineering student.
+
+
+
+==========================
+
+13. CONTACT SECTION
+
+==========================
+
+
+
+Keep:
+
+
+
+Email
+
+
+
+Phone
+
+
+
+LinkedIn
+
+
+
+GitHub
+
+
+
+Resume Download
+
+
+
+Modern contact form.
+
+
+
+==========================
+
+14. RESPONSIVENESS
+
+==========================
+
+
+
+Ensure every page looks perfect on
+
+
+
+Desktop
+
+
+
+Laptop
+
+
+
+Tablet
+
+
+
+Mobile
+
+
+
+==========================
+
+15. FINAL GOAL
+
+==========================
+
+
+
+The portfolio should feel like the website of a genuine Computer Science student preparing for Software Engineering roles.
+
+
+
+It should be clean.
+
+
+
+Modern.
+
+
+
+Premium.
+
+
+
+Professional.
+
+
+
+Elegant.
+
+
+
+Honest.
+
+
+
+Avoid fake statistics.
+
+
+
+Avoid inflated skill percentages.
+
+
+
+Avoid exaggerated achievements.
+
+
+
+Focus on authenticity, readability, and showcasing real projects and real certifications.
+
+
+
+Use my real GitHub:
+
+https://github.com/saikalyan132
+
+
+
+Use my real LinkedIn:
+
+https://www.linkedin.com/in/madhav-kalyan-730178291/
+
+
+
+Do not change my projects or certifications. Only improve the design, authenticity, and user experience.
+
+
+
+==========================
+
+13. EDUCATION
+
+==========================
+
+
+
+Add a dedicated Education section with a clean vertical timeline or modern education cards.
+
+
+
+Display my education exactly as follows:
+
+
+
+🎓 Bachelor of Technology (B.Tech)
+
+Computer Science Engineering (Artificial Intelligence & Machine Learning)
+
+SRM University – AP
+
+2023 – Present
+
+CGPA: 7.8 / 10
+
+
+
+📘 Intermediate (MPC)
+
+Sri Chaitanya Junior College
+
+2021 – 2023
+
+Percentage: 90.2%
+
+
+
+🏫 Secondary School (Class X)
+
+Vivekananda Nextgen English School
+
+2020 – 2021
+
+Percentage: 86.6%
+
+
+
+Design Requirements:
+
+
+
+• Use modern timeline cards with university/school icons.
+
+• Show the current degree (B.Tech) as the highlighted education.
+
+• Display the CGPA and percentages elegantly with badges.
+
+• Add subtle scroll animations.
+
+• Keep the section clean, premium, and recruiter-friendly.
+
+• Do not exaggerate or modify any academic information.
+
+
+
+
+
+the website should be light weight and consists of moderate ui and fast resposive and that too use the simple colours and highlight the skills projects and my name 
